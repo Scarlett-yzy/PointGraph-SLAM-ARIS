@@ -1,11 +1,11 @@
-# SLAM3R-Plus (ARIS course-paper release)
+# PointGraph-SLAM (ARIS course-paper release)
 
-This repository is the reproducibility package for **“SLAM3R-Plus: Globally Consistent Dense Monocular SLAM with Learned Matching.”** It contains the English CVPR 2026-format paper, the core implementation overlays, machine-readable experimental results, figures, and the ARIS research artifacts used to turn the undergraduate thesis into a scoped paper.
+This repository is the reproducibility package for **“PointGraph-SLAM: Globally Consistent Dense Monocular SLAM with Learned Matching.”** It contains the English CVPR 2026-format paper, the core implementation overlays, machine-readable experimental results, figures, and the ARIS research artifacts used to turn the undergraduate thesis into a scoped paper.
 
 ## Submission files
 
-- Final paper: `SLAM3R_Plus_CVPR2026_Final.pdf`
-- Complete code and paper-source archive: `SLAM3R-Plus-ARIS-Code.zip`
+- Final paper: `PointGraph_SLAM_CVPR2026_Final.pdf`
+- Complete code and paper-source archive: `PointGraph-SLAM-ARIS-Code.zip`
 
 ## ARIS and template provenance
 
